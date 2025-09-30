@@ -1,0 +1,9 @@
+{
+  "name": "color-palette-generator",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Generate color palettes from a base color",
+  "main": "index.js",
+  "bin": { "palette": "./index.js" },
+  "license": "MIT"
+}
